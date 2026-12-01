@@ -83,24 +83,3 @@ The execution strategy is designed to:
 
 ---
 
-## Framework Architecture
-
-The project follows a modular structure based on the Page Object Model (POM), separating test scenarios, page interactions, reusable utilities, and test data.
-
-
-├── data/                 # Test users, products, constantsPage Object Models
-├── auth/                 # Authentication
-├── pages/                # Page Object Models
-│
-├── tests/
-│   ├── auth/             # Registration, login, logout, session
-│   ├── products/         # Browse, search, filter, sort, details
-│   ├── cart/             # Add, remove, update quantity
-│   ├── checkout/         # Address, payment, confirmation
-│   ├── account/          # Profile, orders, favourites
-│   ├── contact/          # Contact form validation
-│   
-```
-
----
-
